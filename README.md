@@ -107,3 +107,7 @@ Entre las capacidades más importantes del ensamblador se encuentran:
 * Verificación de rangos válidos para los valores inmediatos según el formato de instrucción.
 * Resolución correcta de etiquetas y saltos mediante un proceso de ensamblado en dos fases.
 * Generación de archivos de salida tanto en **binario** como en **hexadecimal**.
+
+Presentado por
+Santiago Orjuela
+Juan Jose Quintero
